@@ -1,0 +1,21 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      # Security fixes: raised as needed, not on the monthly schedule
+      security:
+        applies-to: security-updates
+        patterns: ["*"]
+      # Routine updates
+      minor-and-patch:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      # Kept apart so a breaking change doesn't hold up the routine updates
+      major:
+        applies-to: version-updates
+        patterns: ["*"]
+        update-types: ["major"]
