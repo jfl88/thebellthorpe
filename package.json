@@ -19,8 +19,8 @@
   },
   "homepage": "https://github.com/jfl88/thebellthorpe.com#readme",
   "dependencies": {
-    "express": "3.0.0alpha4",
-    "jade": "*",
-    "cluster": "*"
+    "express": "^4.22.3",
+    "morgan": "^1.12.1",
+    "pug": "^3.0.4"
   }
 }

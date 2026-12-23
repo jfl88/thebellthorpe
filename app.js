@@ -4,6 +4,7 @@
 
 var express = require('express')
 var cluster = require('cluster')
+var logger = require('morgan')
 var app = express()
 
 if (cluster.isMaster) {
@@ -15,8 +16,8 @@ if (cluster.isMaster) {
 }
 else {
     app.set('views', __dirname + '/views')
-	app.set('view engine', 'jade')
-	app.use(express.logger('dev'))
+	app.set('view engine', 'pug')
+	app.use(logger('dev'))
 
 	app.use(express.static(__dirname + '/public'))
 
