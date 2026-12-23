@@ -1,0 +1,19 @@
+# Deploys to App Engine on every push to master.
+# The trigger and its service account are defined in Terraform in the
+# bellthorpe-homelab repo (infra/gcp/cloud_build.tf).
+steps:
+  - name: gcr.io/google.com/cloudsdktool/google-cloud-cli:slim
+    entrypoint: gcloud
+    args:
+      - app
+      - deploy
+      - app.yaml
+      - --project=$PROJECT_ID
+      - --version=git-$SHORT_SHA
+      - --promote
+      - --quiet
+
+timeout: 1200s
+
+options:
+  logging: CLOUD_LOGGING_ONLY
