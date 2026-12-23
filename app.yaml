@@ -14,7 +14,7 @@
 # [START gae_quickstart_yaml]
 service: default
 env: standard
-runtime: nodejs10
+runtime: nodejs24
 # [END gae_quickstart_yaml]
 
 handlers:
