@@ -2,9 +2,7 @@ doctype html
 html(lang='en')
   head
     meta(charset='utf-8')
-    meta(http-equiv='X-UA-Compatible', content='IE=edge')
     meta(name='viewport', content='width=device-width, initial-scale=1')
-    // The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags
     meta(name='description', content='')
     meta(name='author', content='')
     link(rel='icon', href='favicon.ico')
@@ -15,45 +13,35 @@ html(lang='en')
     link(href='css/main.css', rel='stylesheet')
     // Font Awesome!
     link(href='//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css', rel='stylesheet')
-    // HTML5 shim and Respond.js for IE8 support of HTML5 elements and media queries
-    //if lt IE 9
-      script(src='https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js')
-      script(src='https://oss.maxcdn.com/respond/1.4.2/respond.min.js')
   body
-    // Fixed navbar
-    nav.navbar.navbar-default
+    nav.navbar.navbar-expand-md.bg-body-tertiary.border-bottom
       .container
-        .navbar-header
-          button.navbar-toggle.collapsed(type='button', data-toggle='collapse', data-target='#navbar', aria-expanded='false', aria-controls='navbar')
-            span.sr-only Toggle navigation 
-            span.icon-bar 
-            span.icon-bar
-            span.icon-bar
+        button.navbar-toggler.ms-auto(type='button', data-bs-toggle='collapse', data-bs-target='#navbar', aria-controls='navbar', aria-expanded='false', aria-label='Toggle navigation')
+          span.navbar-toggler-icon
         #navbar.navbar-collapse.collapse
-          ul.nav.navbar-nav
-            li
-              a.navbar-brand(href='/') The Bellthorpe
-            li
-              a(href='#about') About
-            li
-              a(href='/pong') Ping Pong
-            li
-              a(href='/beer') Beer
-            li.dropdown
-              a.dropdown-toggle(href='#', data-toggle='dropdown', role='button', aria-expanded='false') Members
-                span.caret
-              ul.dropdown-menu(role='menu')
+          ul.navbar-nav.mx-auto
+            li.nav-item
+              a.navbar-brand.d-block(href='/') The Bellthorpe
+            li.nav-item
+              a.nav-link(href='#about') About
+            li.nav-item
+              a.nav-link(href='/pong') Ping Pong
+            li.nav-item
+              a.nav-link(href='/beer') Beer
+            li.nav-item.dropdown
+              a.nav-link.dropdown-toggle(href='#', data-bs-toggle='dropdown', role='button', aria-expanded='false') Members
+              ul.dropdown-menu
                 li
-                  a(href='https://apt5.thebellthorpe.com/movies') Movies
+                  a.dropdown-item(href='https://apt5.thebellthorpe.com/movies') Movies
                 li
-                  a(href='https://apt5.thebellthorpe.com/tv') TV
+                  a.dropdown-item(href='https://apt5.thebellthorpe.com/tv') TV
                 li
-                  a(href='https://apt5.thebellthorpe.com/transmission') Transmission
+                  a.dropdown-item(href='https://apt5.thebellthorpe.com/transmission') Transmission
                 li
-                  a(href='https://apt5.thebellthorpe.com/addpong') Add Pong Score
-            li
-              a(href='#contact') Contact
-        // /.nav-collapse
+                  a.dropdown-item(href='https://apt5.thebellthorpe.com/addpong') Add Pong Score
+            li.nav-item
+              a.nav-link(href='#contact') Contact
+        // /.navbar-collapse
     .container
       block content
       .container
@@ -61,7 +49,4 @@ html(lang='en')
           p &copy; thebellthorpe.com 2015
     // /container
     // Placed at the end of the document so the pages load faster
-    script(src='js/jquery.min.js')
-    script(src='js/bootstrap.min.js')
-    // IE10 viewport hack for Surface/desktop Windows 8 bug
-    script(src='js/ie10-viewport-bug-workaround.js')
+    script(src='js/bootstrap.bundle.min.js')

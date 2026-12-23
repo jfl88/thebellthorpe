@@ -1,13 +1,13 @@
 extend layout
 block content
   .container(role="main")
-    .page-header
+    .border-bottom.mt-4.mb-4.pb-2
       h2 The Bellthorpe League
     .row
-      .col-md-6
-        .panel.panel-default
-          .panel-heading Player Stats
-          .panel-body
+      .col-lg-6
+        .card.mb-4
+          .card-header Player Stats
+          .card-body
             .table-responsive
               table.table.table-striped
                 thead
@@ -26,10 +26,10 @@ block content
                     td 4
                     td 1
                     td 7
-      .col-md-6
-        .panel.panel-default
-          .panel-heading Last 10 Singles Matches
-          .panel-body
+      .col-lg-6
+        .card.mb-4
+          .card-header Last 10 Singles Matches
+          .card-body
             .table-responsive
               table.table.table-striped
                 thead

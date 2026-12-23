@@ -1,11 +1,6 @@
-body {
-
-}
-
 .footer {
   padding-top: 10px;
   padding-bottom: 20px;
-  margin-top: 0px;
   border-top: 1px solid #eee;
 }
 
@@ -21,40 +16,9 @@ body {
   font-size: 15px;
 }
 
-.jumbotron {
-  text-align: center;
-  background-color: transparent;
-  padding-top: 0px;
-  padding-bottom: 0px;
-}
-
-.navbar-brand {
-  height: 0px;
-}
-
-.navbar-default {
-  margin: 0px;
-  padding: 0px;
-}
-
-/* Responsive: Portrait tablets and up */
-@media screen and (min-width: 768px) {
-  /* Remove the padding we set earlier */
-  .jumbotron,
-  .footer {
-    padding-right: 0;
-    padding-left: 0;
+/* Space the menu out once it is no longer collapsed */
+@media (min-width: 768px) {
+  .navbar-nav {
+    column-gap: 20px;
   }
-  .navbar-nav{
-    margin: 0 auto;
-    display: table;
-    table-layout: fixed;
-    float:none;
-  }
-  .navbar-nav>li {
-    display: table-cell;
-    float: none;
-    text-align: center;
-    padding-right: 20px;
-  }  
 }

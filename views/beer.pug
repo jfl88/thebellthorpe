@@ -1,46 +1,46 @@
 extend layout
 block content
   .container(role="main")
-    .page-header
+    .border-bottom.mt-4.mb-4.pb-2
       h2 Keg Monitor
     .row
-      .col-md-4.col-sm-12
-        .panel.panel-default.clearfix
-          .panel-body
+      .col-lg-4.col-md-12
+        .card.mb-4
+          .card-body
             .row
-              .col-md-5.col-sm-6.col-xs-7
-                img.img-responsive(src='img/bb.png', alt='Brews Brothers Logo')
-              .col-md-7.col-sm-6.text-right
+              .col-lg-5.col-md-6.col-7
+                img.img-fluid(src='img/bb.png', alt='Brews Brothers Logo')
+              .col-lg-7.col-md-6.col.text-end
                 .beer-brand Brews Brothers
                 .beer-type Ruby Red Ale
-          .panel-footer.text-right On Tap
-      .col-md-4.col-sm-6.col-xs-12
-        .panel.panel-default
-          .panel-body
+          .card-footer.text-end On Tap
+      .col-lg-4.col-md-6.col-12
+        .card.mb-4
+          .card-body
             .row
-              .col-md-3.col-sm-2.col-xs-1
+              .col-lg-3.col-md-2.col-2
                 .huge
                   i.fa.fa-fire
-              .col-md-9.col-sm-10.text-right
+              .col-lg-9.col-md-10.col.text-end
                 .huge #.##&deg;C
-          .panel-footer.text-right Current Temperature
-      .col-md-4.col-sm-6.col-xs-12
-        .panel.panel-default
-          .panel-body
+          .card-footer.text-end Current Temperature
+      .col-lg-4.col-md-6.col-12
+        .card.mb-4
+          .card-body
             .row
-              .col-md-3.col-sm-2.col-xs-1
+              .col-lg-3.col-md-2.col-2
                 .huge
                   i.fa.fa-beer
-              .col-md-9.col-sm-10.text-right
+              .col-lg-9.col-md-10.col.text-end
                 .huge #.##L
-          .panel-footer.text-right Beer Remaining
+          .card-footer.text-end Beer Remaining
     .row
-      .col-md-12
-        .panel.panel-default
-          .panel-heading 
+      .col-lg-12
+        .card.mb-4
+          .card-header 
             i.fa.fa-area-chart
             |  Historical Temperature
-          .panel-body
+          .card-body
             a(href='https://plot.ly/~butters1/221/', target='_blank', style='display: block; text-align: center;')
               | <img src="https://plot.ly/~butters1/221.png" alt="streaming temp sensor data" style="max-width: 100%; max-height: 100%;"  onerror="this.onerror=null;this.src='https://plot.ly/404.png';" />
             script(data-plotly='butters1:221', src='https://plot.ly/embed.js', async)
